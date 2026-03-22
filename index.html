@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harshit Typing Game</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="game-container">
+        <header>
+            <h1>Harshit Typing Game</h1>
+            <div class="stats-bar">
+                <div class="stat">WPM: <span id="wpm">0</span></div>
+                <div class="stat">Accuracy: <span id="accuracy">100</span>%</div>
+                <div class="stat">XP: <span id="xp">0</span></div>
+            </div>
+        </header>
+
+        <main>
+            <div id="level-indicator">Level: Study Notes</div>
+            <div id="text-display" class="text-display">
+                <!-- Text goes here -->
+            </div>
+            <input type="text" id="hidden-input" autocomplete="off" autofocus>
+            
+            <div class="controls">
+                <button id="restart-btn">Restart</button>
+            </div>
+        </main>
+    </div>
+    
+    <div id="boss-overlay" class="hidden">
+        <div class="boss-content">
+            <h2 class="glitch" data-text="BOSS LEVEL UNLOCKED">BOSS LEVEL UNLOCKED</h2>
+            <p>You have proven your speed. Face the final challenge.</p>
+            <button id="start-boss-btn">Start Boss Level</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
